@@ -22,10 +22,12 @@ export async function POST(request: NextRequest) {
       revalidateTag(`article-${entry.slug}`, 'max');
       revalidatePath(`/en/articles/${entry.slug}`);
       revalidatePath(`/ar/articles/${entry.slug}`);
+      revalidatePath(`/it/articles/${entry.slug}`);
     }
 
     revalidatePath('/en');
     revalidatePath('/ar');
+    revalidatePath('/it');
 
     return NextResponse.json({
       revalidated: true,

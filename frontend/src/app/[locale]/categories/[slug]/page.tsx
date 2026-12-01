@@ -18,6 +18,7 @@ export async function generateStaticParams() {
   return [
     ...categories.map((c) => ({ locale: 'en', slug: c.slug })),
     ...categories.map((c) => ({ locale: 'ar', slug: c.slug })),
+    ...categories.map((c) => ({ locale: 'it', slug: c.slug })),
   ];
 }
 
@@ -42,15 +43,23 @@ export default async function CategoryPage({ params }: Props) {
   const slug = resolvedParams.slug;
   const dict = getDictionary(locale);
 
+  const isLatest = slug === 'latest';
   const categories = await getCategories(locale);
-  const category = categories.find((c) => c.slug === slug) || {
-    id: 99,
-    name: slug.charAt(0).toUpperCase() + slug.slice(1),
-    slug,
-    description: '',
-  };
+  const category = isLatest
+    ? {
+        id: 0,
+        name: dict.latestStories,
+        slug: 'latest',
+        description: dict.subheadline,
+      }
+    : categories.find((c) => c.slug === slug) || {
+        id: 99,
+        name: slug.charAt(0).toUpperCase() + slug.slice(1),
+        slug,
+        description: '',
+      };
 
-  const articles = await getArticles({ locale, categorySlug: slug });
+  const articles = await getArticles(isLatest ? { locale } : { locale, categorySlug: slug });
 
   return (
     <div className="space-y-10 pb-16">

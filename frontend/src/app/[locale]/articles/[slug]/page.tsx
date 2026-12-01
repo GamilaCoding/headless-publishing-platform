@@ -17,12 +17,16 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  const enArticles = await getArticles({ locale: 'en' });
-  const arArticles = await getArticles({ locale: 'ar' });
+  const [enArticles, arArticles, itArticles] = await Promise.all([
+    getArticles({ locale: 'en' }),
+    getArticles({ locale: 'ar' }),
+    getArticles({ locale: 'it' }),
+  ]);
 
   return [
     ...enArticles.map((a) => ({ locale: 'en', slug: a.slug })),
     ...arArticles.map((a) => ({ locale: 'ar', slug: a.slug })),
+    ...itArticles.map((a) => ({ locale: 'it', slug: a.slug })),
   ];
 }
 
@@ -46,6 +50,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       languages: {
         en: `/en/articles/${article.slug}`,
         ar: `/ar/articles/${article.slug}`,
+        it: `/it/articles/${article.slug}`,
       },
     },
     openGraph: {

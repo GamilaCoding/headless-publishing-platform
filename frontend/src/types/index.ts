@@ -1,4 +1,4 @@
-export type Locale = 'en' | 'ar';
+export type Locale = 'en' | 'ar' | 'it';
 
 export interface Author {
   id: number;

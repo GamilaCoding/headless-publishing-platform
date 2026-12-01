@@ -15,7 +15,7 @@ interface LayoutProps {
 }
 
 export async function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'ar' }];
+  return [{ locale: 'en' }, { locale: 'ar' }, { locale: 'it' }];
 }
 
 export async function generateMetadata({
@@ -26,6 +26,7 @@ export async function generateMetadata({
   const resolvedParams = await params;
   const locale = (resolvedParams.locale as Locale) || 'en';
   const dict = getDictionary(locale);
+  const ogLocale = locale === 'ar' ? 'ar_AR' : locale === 'it' ? 'it_IT' : 'en_US';
 
   return {
     title: {
@@ -38,13 +39,14 @@ export async function generateMetadata({
       languages: {
         en: '/en',
         ar: '/ar',
+        it: '/it',
       },
     },
     openGraph: {
       title: dict.siteName,
       description: dict.subheadline,
       type: 'website',
-      locale: locale === 'ar' ? 'ar_AR' : 'en_US',
+      locale: ogLocale,
     },
   };
 }

@@ -3,7 +3,7 @@ export default () => ({
     enabled: true,
     config: {
       defaultLocale: 'en',
-      locales: ['en', 'ar'],
+      locales: ['en', 'ar', 'it'],
     },
   },
 });

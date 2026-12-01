@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
-const supportedLocales = ['en', 'ar'];
+const supportedLocales = ['en', 'ar', 'it'];
 const defaultLocale = 'en';
 
 export function proxy(request: NextRequest) {
@@ -36,6 +36,8 @@ export function proxy(request: NextRequest) {
     const acceptLanguage = request.headers.get('accept-language') || '';
     if (acceptLanguage.includes('ar')) {
       targetLocale = 'ar';
+    } else if (acceptLanguage.includes('it')) {
+      targetLocale = 'it';
     }
   }
 

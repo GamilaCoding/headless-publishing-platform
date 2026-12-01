@@ -399,4 +399,155 @@ Between the close of the workday and the first course of dinner lies a sacred in
       description: 'تاريخ تقاليد الأبيريتيفو الأوروبي وفن الاستمتاع بالحوار والنكهات الهادئة.',
     },
   },
+
+  // ================= ITALIAN ARTICLES =================
+  {
+    id: 201,
+    title: 'L’Arte dei Cocktail Classici: Ricette Senza Tempo',
+    slug: 'art-of-classic-cocktails-timeless-recipes',
+    excerpt: 'Scopri i segreti dietro i cocktail più iconici che hanno superato la prova del tempo, dal Manhattan all’Old Fashioned.',
+    content: `
+# L’Arte dei Cocktail Classici: Ricette Senza Tempo
+
+Ogni grande cocktail è uno studio di precisione ed equilibrio. Quando eliminiamo la teatralità superflua, rimane un dialogo elegante tra spirito, amaro, acido e dolce.
+
+## Le Basi dell’Eleganza
+L’età d’oro dei cocktail non era definita da infinite varianti, ma dalla perfezione disciplinata di cinque strutture essenziali:
+1. **La Base Spiritosa**: Segale, bourbon, cognac o gin lasciati esprimere con pulizia.
+2. **L’Elemento di Equilibrio**: Vermouth dolce italiano o aperitivi secchi francesi.
+3. **L’Accento Aromatico**: Poche gocce di bitter per unire le note.
+
+> *"Un cocktail non è solo una combinazione di liquidi; è un’atmosfera racchiusa in un bicchiere di cristallo."*
+    `,
+    coverUrl: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80',
+    featured: true,
+    isNew: true,
+    readingTime: 4,
+    publishedAt: '2026-01-28',
+    locale: 'it',
+    category: { id: 1, name: 'Cocktail', slug: 'cocktails' },
+    author: mockAuthors[0],
+    seo: {
+      title: 'L’Arte dei Cocktail Classici: Ricette Senza Tempo | Beverage & Bar',
+      description: 'Padroneggia i cocktail iconici con proporzioni senza tempo e consigli da esperti.',
+    },
+  },
+  {
+    id: 202,
+    title: 'Dietro il Bancone: Intervista a un Maestro Mixologist',
+    slug: 'behind-the-bar-master-mixologist',
+    excerpt: 'Una conversazione intima su filosofia, ospitalità e creazione di drink che evocano nostalgia.',
+    content: `
+# Dietro il Bancone: Intervista a un Maestro Mixologist
+
+In un angolo tranquillo di Kyoto, dietro una porta di cedro senza insegna, il Maestro Hiroshi Tanaka dedica da trentaquattro anni la sua arte a una clientela affezionata.
+
+## L’Ospitalità come Rito
+"Le persone non entrano in un bar solo perché hanno sete," spiega Tanaka mentre scolpisce a mano una sfera di ghiaccio. "Cercano un momento di passaggio, un rifugio dove la loro presenza è accolta con sincero rispetto."
+    `,
+    coverUrl: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=1200&q=80',
+    featured: false,
+    isNew: false,
+    readingTime: 6,
+    publishedAt: '2026-01-22',
+    locale: 'it',
+    category: { id: 3, name: 'Persone', slug: 'people' },
+    author: mockAuthors[1],
+    seo: {
+      title: 'Dietro il Bancone: Intervista al Maestro Tanaka | Beverage & Bar',
+      description: 'Esplora la filosofia della precisione giapponese e dell’ospitalità.',
+    },
+  },
+  {
+    id: 203,
+    title: 'I 10 Speakeasy Nascosti da Visitare Assolutamente',
+    slug: 'top-10-hidden-speakeasies',
+    excerpt: 'Oltrepassa librerie segrete e porte di antiche farmacie per scoprire i locali più affascinanti del mondo.',
+    content: `
+# I 10 Speakeasy Nascosti da Visitare Assolutamente
+
+Il fascino dei locali segreti non sta nell’effetto sorpresa, ma nella cura intenzionale dell’intimità. Quando l’accesso è discreto, la sala diventa un luogo di conversazione autentica.
+    `,
+    coverUrl: 'https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=1200&q=80',
+    featured: false,
+    isNew: false,
+    readingTime: 5,
+    publishedAt: '2026-01-19',
+    locale: 'it',
+    category: { id: 2, name: 'Locali', slug: 'bars' },
+    author: mockAuthors[2],
+    seo: {
+      title: 'I 10 Speakeasy Nascosti da Visitare | Beverage & Bar',
+      description: 'Una guida globale ai cocktail bar più discreti e suggestivi.',
+    },
+  },
+  {
+    id: 204,
+    title: 'L’Architettura del Bicchiere: Forma, Aerazione e Profumo',
+    slug: 'architecture-of-glassware',
+    excerpt: 'Perché la geometria di una coppa o di un bicchiere Nick & Nora guida gli aromi verso il palato.',
+    content: `
+# L’Architettura del Bicchiere: Forma, Aerazione e Profumo
+
+Il bicchiere non è mai un contenitore passivo. La curvatura del bordo dirige il liquido e regola la diffusione degli oli essenziali botanici.
+    `,
+    coverUrl: 'https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1200&q=80',
+    featured: true,
+    isNew: false,
+    readingTime: 3,
+    publishedAt: '2026-01-15',
+    locale: 'it',
+    category: { id: 1, name: 'Cocktail', slug: 'cocktails' },
+    author: mockAuthors[0],
+    seo: {
+      title: 'L’Architettura del Bicchiere | Beverage & Bar',
+      description: 'Come la geometria del cristallo esalta la degustazione.',
+    },
+  },
+  {
+    id: 205,
+    title: 'Botaniche Selvagge: Dalle Scogliere all’Alambicco',
+    slug: 'wild-botanicals-distillation',
+    excerpt: 'I distillatori contemporanei scelgono erbe alpine e costiere locali al posto degli aromi industriali.',
+    content: `
+# Botaniche Selvagge: Dalle Scogliere all’Alambicco
+
+Lungo le coste battute dal vento, i maestri distillatori raccolgono ginepro selvatico ed erbe spontanee per creare distillati che raccontano il territorio.
+    `,
+    coverUrl: 'https://images.unsplash.com/photo-1527061011665-3652c757a4d4?auto=format&fit=crop&w=1200&q=80',
+    featured: true,
+    isNew: false,
+    readingTime: 5,
+    publishedAt: '2026-01-10',
+    locale: 'it',
+    category: { id: 5, name: 'Marchi', slug: 'brands' },
+    author: mockAuthors[1],
+    seo: {
+      title: 'Botaniche Selvagge nella Distillazione | Beverage & Bar',
+      description: 'La raccolta sostenibile nel mondo degli spiriti artigianali.',
+    },
+  },
+  {
+    id: 206,
+    title: 'L’Ora dell’Aperitivo: La Tradizione Europea Riscoperta',
+    slug: 'european-aperitivo-tradition',
+    excerpt: 'Il rito lento del tardo pomeriggio tra bitter, soda e conversazione torna protagonista nelle città moderne.',
+    content: `
+# L’Ora dell’Aperitivo: La Tradizione Europea Riscoperta
+
+Tra la fine della giornata lavorativa e la cena esiste una pausa sacra: l’ora dell’aperitivo. Nata tra Torino e Milano, ci ricorda che bere bene è prima di tutto un gesto sociale.
+    `,
+    coverUrl: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1200&q=80',
+    featured: true,
+    isNew: false,
+    readingTime: 4,
+    publishedAt: '2026-01-05',
+    locale: 'it',
+    category: { id: 6, name: 'Eventi', slug: 'events' },
+    author: mockAuthors[2],
+    seo: {
+      title: 'L’Ora dell’Aperitivo | Beverage & Bar',
+      description: 'Riscopri la tradizione europea dell’aperitivo e dell’incontro.',
+    },
+  },
 ];

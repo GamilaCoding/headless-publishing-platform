@@ -27,8 +27,10 @@ const dictContent = fs.readFileSync(dictPath, 'utf8');
 
 assert(dictContent.includes('en: {'), 'English dictionary exists');
 assert(dictContent.includes('ar: {'), 'Arabic dictionary exists');
+assert(dictContent.includes('it: {'), 'Italian dictionary exists');
 assert(dictContent.includes('Life Is an Experience. Pour It Well.'), 'English tagline defined');
 assert(dictContent.includes('الحياة تجربة.. فاسكبها بإتقان.'), 'Arabic tagline defined');
+assert(dictContent.includes('La Vita è un’Esperienza. Versala Bene.'), 'Italian tagline defined');
 assert(dictContent.includes('Draft Mode Active'), 'English draft banner defined');
 assert(dictContent.includes('وضع المعاينة نشط'), 'Arabic draft banner defined');
 
